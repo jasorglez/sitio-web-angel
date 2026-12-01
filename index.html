@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instituto Tecnológico de Tuxtepec</title>
+
+    <!-- Bootstrap proporcionado por el profesor -->
+    <link rel="stylesheet"
+          href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet"
+          href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         ENCABEZADO
+    ====================================== -->
+    <header class="encabezado">
+
+        <div class="container">
+
+            <div class="row align-items-center justify-content-center">
+
+                <div class="col-auto">
+
+                    <img src="img/logo.png.jpeg"
+                         alt="Logo del Tecnológico"
+                         style="width: 110px; height: 80px; object-fit: contain;">
+
+                </div>
+
+                <div class="col-auto text-start">
+
+                    <h1 class="mb-1">
+                        Instituto Tecnológico de Tuxtepec
+                    </h1>
+
+                    <p class="mb-0">
+                        Tecnológico Nacional de México
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         MENÚ DE NAVEGACIÓN
+    ====================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#inicio">
+                ITTux
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#oferta">
+                            Oferta Educativa
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#avisos">
+                            Avisos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =====================================
+         INICIO
+    ====================================== -->
+    <section id="inicio" class="banner">
+
+        <div class="container">
+
+            <h2>
+                Bienvenidos al Instituto Tecnológico de Tuxtepec
+            </h2>
+
+            <p>
+                Educación, tecnología e innovación
+                para formar profesionistas.
+            </p>
+
+            <!-- BOTÓN FUNCIONAL -->
+            <a href="#oferta"
+               class="btn btn-principal mt-3">
+
+                Ver oferta educativa
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         NUESTRA INSTITUCIÓN
+    ====================================== -->
+    <section id="nosotros" class="seccion">
+
+        <div class="container">
+
+            <h2 class="titulo-seccion">
+                Nuestra Institución
+            </h2>
+
+            <div class="linea"></div>
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-5">
+
+                    <h3>
+                        Instituto Tecnológico de Tuxtepec
+                    </h3>
+
+                    <p>
+                        El Instituto Tecnológico de Tuxtepec
+                        es una institución de educación superior
+                        dedicada a la formación profesional
+                        y tecnológica.
+                    </p>
+
+                    <p>
+                        Promueve la educación, la ciencia,
+                        la tecnología y la innovación para
+                        contribuir al desarrollo de la región.
+                    </p>
+
+                </div>
+
+                <div class="col-md-7">
+
+                    <img src="img/imagen1.jpeg"
+                         class="img-fluid rounded w-100 shadow-sm"
+                         alt="Instituto Tecnológico de Tuxtepec">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         OFERTA EDUCATIVA
+    ====================================== -->
+    <section id="oferta" class="seccion">
+
+        <div class="container">
+
+            <h2 class="titulo-seccion">
+                Oferta Educativa
+            </h2>
+
+            <div class="linea"></div>
+
+            <div class="row g-4">
+
+
+                <!-- =================================
+                     SISTEMAS COMPUTACIONALES
+                ================================== -->
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="img/imagen2.jpeg"
+                             class="card-img-top"
+                             alt="Ingeniería en Sistemas Computacionales"
+                             style="height: 250px; object-fit: cover;">
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                Ingeniería en Sistemas Computacionales
+                            </h5>
+
+                            <p class="card-text">
+                                Formación en programación,
+                                bases de datos, redes y
+                                desarrollo de software.
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-primary mt-auto"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalSistemas">
+
+                                Más información
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                     LICENCIATURA EN ADMINISTRACIÓN
+                ================================== -->
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="img/imagen3.jpeg"
+                             class="card-img-top"
+                             alt="Licenciatura en Administración"
+                             style="height: 250px; object-fit: cover;">
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                Licenciatura en Administración
+                            </h5>
+
+                            <p class="card-text">
+                                Formación de profesionistas capaces
+                                de gestionar organizaciones,
+                                recursos y proyectos empresariales.
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-success mt-auto"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalAdministracion">
+
+                                Más información
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                     INGENIERÍA ELECTRÓNICA
+                ================================== -->
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="img/imagen4.jpeg"
+                             class="card-img-top"
+                             alt="Ingeniería Electrónica"
+                             style="height: 250px; object-fit: cover;">
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                Ingeniería Electrónica
+                            </h5>
+
+                            <p class="card-text">
+                                Formación relacionada con
+                                sistemas electrónicos, control,
+                                automatización y nuevas tecnologías.
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-danger mt-auto"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalElectronica">
+
+                                Más información
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         AVISOS
+    ====================================== -->
+    <section id="avisos" class="seccion">
+
+        <div class="container">
+
+            <h2 class="titulo-seccion">
+                Avisos
+            </h2>
+
+            <div class="linea"></div>
+
+            <div class="alert alert-primary">
+
+                <strong>Inscripciones:</strong>
+
+                Consulta las fechas y requisitos
+                correspondientes al periodo escolar.
+
+            </div>
+
+            <div class="alert alert-success">
+
+                <strong>Actividades académicas:</strong>
+
+                Participa en los eventos y actividades
+                organizadas por nuestra institución.
+
+            </div>
+
+            <div class="alert alert-danger">
+
+                <strong>Aviso importante:</strong>
+
+                Mantente informado de los comunicados
+                dirigidos a estudiantes.
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CONTACTO
+    ====================================== -->
+    <section id="contacto" class="seccion">
+
+        <div class="container">
+
+            <h2 class="titulo-seccion">
+                Contacto
+            </h2>
+
+            <div class="linea"></div>
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+                    <h4>
+                        Instituto Tecnológico de Tuxtepec
+                    </h4>
+
+                    <p>
+                        San Juan Bautista Tuxtepec,
+                        Oaxaca, México.
+                    </p>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <h4>
+                        Información
+                    </h4>
+
+                    <p>
+                        Tecnológico Nacional de México
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+    <footer>
+
+        <div class="container">
+
+            <p class="mb-1">
+                Instituto Tecnológico de Tuxtepec
+            </p>
+
+            <p class="mb-0">
+                Práctica de Programación Web
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         MODAL SISTEMAS
+    ====================================== -->
+    <div class="modal fade"
+         id="modalSistemas"
+         tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">
+                        Ingeniería en Sistemas Computacionales
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="img/imagen2.jpeg"
+                         class="img-fluid rounded mb-3"
+                         alt="Sistemas Computacionales">
+
+                    <p>
+                        Esta carrera prepara profesionistas
+                        para desarrollar software, administrar
+                        bases de datos, redes y sistemas
+                        computacionales.
+                    </p>
+
+                    <p>
+                        También permite adquirir conocimientos
+                        relacionados con programación,
+                        tecnologías web y desarrollo de
+                        aplicaciones.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+
+                        Cerrar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         MODAL ADMINISTRACIÓN
+    ====================================== -->
+    <div class="modal fade"
+         id="modalAdministracion"
+         tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">
+                        Licenciatura en Administración
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="img/imagen3.jpeg"
+                         class="img-fluid rounded mb-3"
+                         alt="Licenciatura en Administración">
+
+                    <p>
+                        Esta carrera forma profesionistas
+                        capaces de administrar organizaciones
+                        y participar en la planeación y
+                        dirección de empresas.
+                    </p>
+
+                    <p>
+                        Los estudiantes desarrollan conocimientos
+                        relacionados con administración,
+                        recursos humanos, proyectos y
+                        gestión empresarial.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+
+                        Cerrar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         MODAL ELECTRÓNICA
+    ====================================== -->
+    <div class="modal fade"
+         id="modalElectronica"
+         tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">
+                        Ingeniería Electrónica
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="img/imagen4.jpeg"
+                         class="img-fluid rounded mb-3"
+                         alt="Ingeniería Electrónica">
+
+                    <p>
+                        Esta carrera prepara profesionistas
+                        para trabajar con sistemas electrónicos,
+                        automatización, control y tecnología.
+                    </p>
+
+                    <p>
+                        Los estudiantes desarrollan conocimientos
+                        en electrónica, circuitos, sistemas
+                        digitales y control de procesos.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+
+                        Cerrar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         JAVASCRIPT DE BOOTSTRAP
+    ====================================== -->
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

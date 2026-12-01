@@ -1,0 +1,286 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+
+
+.encabezado {
+    background-color: #0b3d75;
+    color: white;
+    padding: 18px 0;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.encabezado p {
+    margin: 0;
+    font-size: 17px;
+}
+
+
+
+.navbar {
+    background-color: #072f5f !important;
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 22px;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    padding: 10px 16px !important;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    background-color: #198754;
+    color: white !important;
+}
+
+
+
+.banner {
+    background-color: #0b3d75;
+    color: white;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.banner h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+
+
+.btn-principal {
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 17px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #146c43;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+
+.seccion {
+    padding: 65px 20px;
+}
+
+.titulo-seccion {
+    color: #0b3d75;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+
+
+.linea {
+    width: 75px;
+    height: 4px;
+    background-color: #dc3545;
+    margin: 12px auto 40px auto;
+    border-radius: 5px;
+}
+
+
+
+#nosotros h3 {
+    color: #0b3d75;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#nosotros p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+#nosotros img {
+    max-height: 430px;
+    object-fit: cover;
+}
+
+
+
+
+#oferta {
+    background-color: #f5f7f9;
+}
+
+
+
+
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    width: 100%;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    color: #0b3d75;
+    font-weight: bold;
+    min-height: 48px;
+}
+
+.card-text {
+    line-height: 1.6;
+}
+
+
+
+.card .btn {
+    padding: 10px;
+    font-weight: bold;
+}
+
+
+
+
+#avisos .alert {
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+}
+
+
+
+
+#contacto {
+    background-color: #f5f7f9;
+}
+
+#contacto h4 {
+    color: #0b3d75;
+    font-weight: bold;
+}
+
+
+
+
+.modal-header {
+    background-color: #0b3d75;
+    color: white;
+}
+
+.modal-header .btn-close {
+    background-color: white;
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+.modal-body {
+    line-height: 1.6;
+}
+
+.modal-body img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+
+
+
+footer {
+    background-color: #07294d;
+    color: white;
+    text-align: center;
+    padding: 28px 20px;
+}
+
+
+
+footer {
+    border-top: 5px solid #198754;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .encabezado {
+        text-align: center;
+    }
+
+    .encabezado h1 {
+        font-size: 23px;
+    }
+
+    .encabezado img {
+        width: 70px !important;
+        height: 60px !important;
+    }
+
+    .banner {
+        padding: 55px 15px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+
+    .banner p {
+        font-size: 17px;
+    }
+
+    .titulo-seccion {
+        font-size: 27px;
+    }
+
+    .seccion {
+        padding: 50px 15px;
+    }
+
+    #nosotros img {
+        margin-top: 20px;
+    }
+
+}
